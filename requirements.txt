@@ -1,0 +1,6 @@
+streamlit
+underthesea
+plotly
+wordcloud
+pandas
+matplotlib
